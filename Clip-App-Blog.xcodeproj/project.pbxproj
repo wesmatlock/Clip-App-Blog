@@ -1,0 +1,616 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		156455C55DCC0A0F06CDD8ED /* Shirt.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1C43269B3D9A447253A6275 /* Shirt.swift */; };
+		25ABBD8401D24CCE2A051A95 /* Order.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48177E596ED05EB9BA1513A5 /* Order.swift */; };
+		2740AF1D1784C23E8582B481 /* MetallicaTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AFB1086C0D2D8A57E26A5DD /* MetallicaTheme.swift */; };
+		35A9975A429458A088583270 /* TourMerchClip.app in Embed App Clips */ = {isa = PBXBuildFile; fileRef = 9CF6757D14A9B3392858703B /* TourMerchClip.app */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		4AE3A15D4B9548769B359DCB /* SharedOrderStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE4EEC5E589047F6BA456A8F /* SharedOrderStore.swift */; };
+		4EF685AC1AA32267DBB5A601 /* ShirtDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46C97A89480820356357E7F4 /* ShirtDetailView.swift */; };
+		4FF835D45714312BD6291C1C /* ApplePayHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD05A76A6562B944FFBE718D /* ApplePayHandler.swift */; };
+		725B91463754464BDE6DDC1E /* TourMerchClipApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B290F4DA4BEFB6EE58D8C27 /* TourMerchClipApp.swift */; };
+		77B04190948D8BA6D8B96D64 /* TourStop.swift in Sources */ = {isa = PBXBuildFile; fileRef = E51F7EFCD9B3816331A8F70C /* TourStop.swift */; };
+		8291B40501449D30202F19BB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 037ABCFBD93F4352C8058E27 /* ContentView.swift */; };
+		961CA32F83812F6072A1928D /* ClipRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06845E123A7DD35101F2872B /* ClipRootView.swift */; };
+		9E9041AD4DE9EA177DD28C35 /* Shirt.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1C43269B3D9A447253A6275 /* Shirt.swift */; };
+		B0A78DB0FFD6AC29C307EF4C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B7F3767B0614CA7DCDABE985 /* Assets.xcassets */; };
+		B4024452D0136AAA20986D62 /* InvocationContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9800603AECC8E30244B8BC70 /* InvocationContext.swift */; };
+		C0479C1DF44866243C13ED03 /* ApplePayHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD05A76A6562B944FFBE718D /* ApplePayHandler.swift */; };
+		C7EA23BC47EE01222A75A4DA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97BA726C1841C07812673B9E /* Assets.xcassets */; };
+		D74492E4453948F2A06ABFCE /* TourStop.swift in Sources */ = {isa = PBXBuildFile; fileRef = E51F7EFCD9B3816331A8F70C /* TourStop.swift */; };
+		DD6DCB5CF38DF6489854179F /* MetallicaTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AFB1086C0D2D8A57E26A5DD /* MetallicaTheme.swift */; };
+		E14901D63D2CD816B1F7A743 /* SharedOrderStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE4EEC5E589047F6BA456A8F /* SharedOrderStore.swift */; };
+		E6EB879003DD303E6AFC4B58 /* OrderHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B76935F1A56EE1210D8FB320 /* OrderHistoryView.swift */; };
+		E919E0BA8CD03F137ABA5A4A /* MerchCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FE1015424156FC9E664A977 /* MerchCatalog.swift */; };
+		F70B9EF1C3B5DB87C18C6C7B /* TourMerchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA8AA901E78974E593488CA6 /* TourMerchApp.swift */; };
+		FAFB18421FA157D4869063E9 /* CheckoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BA77D1551938B5D6BB11270 /* CheckoutView.swift */; };
+		FB95D8949B942D32B3A56090 /* Order.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48177E596ED05EB9BA1513A5 /* Order.swift */; };
+		FC48AEBDAAB008F9C22E85B3 /* MerchCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FE1015424156FC9E664A977 /* MerchCatalog.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0AACD8537E53A8C3A40D9D67 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5434650CEDFF9F57C03554B4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7F1450C1F7EBE983F6C70BC7;
+			remoteInfo = TourMerchClip;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		51ECCAAFAE14674A5448344F /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+				35A9975A429458A088583270 /* TourMerchClip.app in Embed App Clips */,
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		037ABCFBD93F4352C8058E27 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		06845E123A7DD35101F2872B /* ClipRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipRootView.swift; sourceTree = "<group>"; };
+		1FE1015424156FC9E664A977 /* MerchCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MerchCatalog.swift; sourceTree = "<group>"; };
+		2241DA37032C05E0A7E4EBF5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		46C97A89480820356357E7F4 /* ShirtDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShirtDetailView.swift; sourceTree = "<group>"; };
+		48177E596ED05EB9BA1513A5 /* Order.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Order.swift; sourceTree = "<group>"; };
+		5A0AEDB9F2E8F2E280CB4FD2 /* TourMerchClip.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TourMerchClip.entitlements; sourceTree = "<group>"; };
+		5B290F4DA4BEFB6EE58D8C27 /* TourMerchClipApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TourMerchClipApp.swift; sourceTree = "<group>"; };
+		7E37BE34702FA04530E57AF2 /* TourMerch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TourMerch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8AFB1086C0D2D8A57E26A5DD /* MetallicaTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetallicaTheme.swift; sourceTree = "<group>"; };
+		97BA726C1841C07812673B9E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9800603AECC8E30244B8BC70 /* InvocationContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvocationContext.swift; sourceTree = "<group>"; };
+		9BA77D1551938B5D6BB11270 /* CheckoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckoutView.swift; sourceTree = "<group>"; };
+		9CF6757D14A9B3392858703B /* TourMerchClip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TourMerchClip.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B76935F1A56EE1210D8FB320 /* OrderHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderHistoryView.swift; sourceTree = "<group>"; };
+		B7F3767B0614CA7DCDABE985 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CD05A76A6562B944FFBE718D /* ApplePayHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplePayHandler.swift; sourceTree = "<group>"; };
+		D51E10BC659D65FEA5A54783 /* TourMerch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TourMerch.entitlements; sourceTree = "<group>"; };
+		DE4EEC5E589047F6BA456A8F /* SharedOrderStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedOrderStore.swift; sourceTree = "<group>"; };
+		E51F7EFCD9B3816331A8F70C /* TourStop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TourStop.swift; sourceTree = "<group>"; };
+		EA8AA901E78974E593488CA6 /* TourMerchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TourMerchApp.swift; sourceTree = "<group>"; };
+		F1C43269B3D9A447253A6275 /* Shirt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shirt.swift; sourceTree = "<group>"; };
+		FC1F8331996F2DE287EBEB3B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		23B7C86950E24838F7634FCE /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				DE4EEC5E589047F6BA456A8F /* SharedOrderStore.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		380CE902B7C486FCA3E859BC /* Catalog */ = {
+			isa = PBXGroup;
+			children = (
+				1FE1015424156FC9E664A977 /* MerchCatalog.swift */,
+			);
+			path = Catalog;
+			sourceTree = "<group>";
+		};
+		40A8043B61E0B54C3BFD27C1 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2241DA37032C05E0A7E4EBF5 /* Info.plist */,
+				D51E10BC659D65FEA5A54783 /* TourMerch.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4A63743DA16A31859C89FAB6 = {
+			isa = PBXGroup;
+			children = (
+				B15BE85302AF4E7266821A7B /* Shared */,
+				66BB06B79EB328FAE8D3525D /* TourMerch */,
+				A0C1CEE1E4D77D58CB293C23 /* TourMerchClip */,
+				A26F3398A48D0C1066FAB4A0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		66BB06B79EB328FAE8D3525D /* TourMerch */ = {
+			isa = PBXGroup;
+			children = (
+				40A8043B61E0B54C3BFD27C1 /* Resources */,
+				EF0883100BA220C8FAC49A07 /* Views */,
+				97BA726C1841C07812673B9E /* Assets.xcassets */,
+				EA8AA901E78974E593488CA6 /* TourMerchApp.swift */,
+			);
+			path = TourMerch;
+			sourceTree = "<group>";
+		};
+		974D81FC82293B66E6A18DB8 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FC1F8331996F2DE287EBEB3B /* Info.plist */,
+				5A0AEDB9F2E8F2E280CB4FD2 /* TourMerchClip.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A0C1CEE1E4D77D58CB293C23 /* TourMerchClip */ = {
+			isa = PBXGroup;
+			children = (
+				BBA29300FC2E04ED55B46066 /* Invocation */,
+				974D81FC82293B66E6A18DB8 /* Resources */,
+				C043AEBC1316532B43438FD5 /* Views */,
+				B7F3767B0614CA7DCDABE985 /* Assets.xcassets */,
+				5B290F4DA4BEFB6EE58D8C27 /* TourMerchClipApp.swift */,
+			);
+			path = TourMerchClip;
+			sourceTree = "<group>";
+		};
+		A26F3398A48D0C1066FAB4A0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7E37BE34702FA04530E57AF2 /* TourMerch.app */,
+				9CF6757D14A9B3392858703B /* TourMerchClip.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B15BE85302AF4E7266821A7B /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				E8DEAA83B994DD397825C7C2 /* Branding */,
+				380CE902B7C486FCA3E859BC /* Catalog */,
+				F670FE7BC4C798D2118C62DE /* Models */,
+				F087D9DC984DD3531DCE139C /* Payment */,
+				23B7C86950E24838F7634FCE /* Storage */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		BBA29300FC2E04ED55B46066 /* Invocation */ = {
+			isa = PBXGroup;
+			children = (
+				9800603AECC8E30244B8BC70 /* InvocationContext.swift */,
+			);
+			path = Invocation;
+			sourceTree = "<group>";
+		};
+		C043AEBC1316532B43438FD5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9BA77D1551938B5D6BB11270 /* CheckoutView.swift */,
+				06845E123A7DD35101F2872B /* ClipRootView.swift */,
+				46C97A89480820356357E7F4 /* ShirtDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E8DEAA83B994DD397825C7C2 /* Branding */ = {
+			isa = PBXGroup;
+			children = (
+				8AFB1086C0D2D8A57E26A5DD /* MetallicaTheme.swift */,
+			);
+			path = Branding;
+			sourceTree = "<group>";
+		};
+		EF0883100BA220C8FAC49A07 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				037ABCFBD93F4352C8058E27 /* ContentView.swift */,
+				B76935F1A56EE1210D8FB320 /* OrderHistoryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F087D9DC984DD3531DCE139C /* Payment */ = {
+			isa = PBXGroup;
+			children = (
+				CD05A76A6562B944FFBE718D /* ApplePayHandler.swift */,
+			);
+			path = Payment;
+			sourceTree = "<group>";
+		};
+		F670FE7BC4C798D2118C62DE /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				48177E596ED05EB9BA1513A5 /* Order.swift */,
+				F1C43269B3D9A447253A6275 /* Shirt.swift */,
+				E51F7EFCD9B3816331A8F70C /* TourStop.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7F1450C1F7EBE983F6C70BC7 /* TourMerchClip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 09B9408F51D6954FB11697BB /* Build configuration list for PBXNativeTarget "TourMerchClip" */;
+			buildPhases = (
+				6E3EEAAF186AF8679D3A41B8 /* Sources */,
+				8085403953C73F4D6586241F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TourMerchClip;
+			packageProductDependencies = (
+			);
+			productName = TourMerchClip;
+			productReference = 9CF6757D14A9B3392858703B /* TourMerchClip.app */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
+		};
+		9ADC0F4004EF7974347665C4 /* TourMerch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2410ACD523EA77499F040BFE /* Build configuration list for PBXNativeTarget "TourMerch" */;
+			buildPhases = (
+				E0F62BF825CE73531A7FB4EC /* Sources */,
+				FFDBBE490A443DEB3FCAE274 /* Resources */,
+				51ECCAAFAE14674A5448344F /* Embed App Clips */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				867133854EB3590EDA3F2307 /* PBXTargetDependency */,
+			);
+			name = TourMerch;
+			packageProductDependencies = (
+			);
+			productName = TourMerch;
+			productReference = 7E37BE34702FA04530E57AF2 /* TourMerch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5434650CEDFF9F57C03554B4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					7F1450C1F7EBE983F6C70BC7 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					9ADC0F4004EF7974347665C4 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A37569EC4FF6963A4F8DFA83 /* Build configuration list for PBXProject "Clip-App-Blog" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4A63743DA16A31859C89FAB6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A26F3398A48D0C1066FAB4A0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9ADC0F4004EF7974347665C4 /* TourMerch */,
+				7F1450C1F7EBE983F6C70BC7 /* TourMerchClip */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8085403953C73F4D6586241F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0A78DB0FFD6AC29C307EF4C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FFDBBE490A443DEB3FCAE274 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C7EA23BC47EE01222A75A4DA /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6E3EEAAF186AF8679D3A41B8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0479C1DF44866243C13ED03 /* ApplePayHandler.swift in Sources */,
+				FAFB18421FA157D4869063E9 /* CheckoutView.swift in Sources */,
+				961CA32F83812F6072A1928D /* ClipRootView.swift in Sources */,
+				B4024452D0136AAA20986D62 /* InvocationContext.swift in Sources */,
+				E919E0BA8CD03F137ABA5A4A /* MerchCatalog.swift in Sources */,
+				DD6DCB5CF38DF6489854179F /* MetallicaTheme.swift in Sources */,
+				25ABBD8401D24CCE2A051A95 /* Order.swift in Sources */,
+				E14901D63D2CD816B1F7A743 /* SharedOrderStore.swift in Sources */,
+				9E9041AD4DE9EA177DD28C35 /* Shirt.swift in Sources */,
+				4EF685AC1AA32267DBB5A601 /* ShirtDetailView.swift in Sources */,
+				725B91463754464BDE6DDC1E /* TourMerchClipApp.swift in Sources */,
+				D74492E4453948F2A06ABFCE /* TourStop.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0F62BF825CE73531A7FB4EC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4FF835D45714312BD6291C1C /* ApplePayHandler.swift in Sources */,
+				8291B40501449D30202F19BB /* ContentView.swift in Sources */,
+				FC48AEBDAAB008F9C22E85B3 /* MerchCatalog.swift in Sources */,
+				2740AF1D1784C23E8582B481 /* MetallicaTheme.swift in Sources */,
+				FB95D8949B942D32B3A56090 /* Order.swift in Sources */,
+				E6EB879003DD303E6AFC4B58 /* OrderHistoryView.swift in Sources */,
+				4AE3A15D4B9548769B359DCB /* SharedOrderStore.swift in Sources */,
+				156455C55DCC0A0F06CDD8ED /* Shirt.swift in Sources */,
+				F70B9EF1C3B5DB87C18C6C7B /* TourMerchApp.swift in Sources */,
+				77B04190948D8BA6D8B96D64 /* TourStop.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		867133854EB3590EDA3F2307 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7F1450C1F7EBE983F6C70BC7 /* TourMerchClip */;
+			targetProxy = 0AACD8537E53A8C3A40D9D67 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		74543A509AC80FC679435147 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TourMerchClip/Resources/TourMerchClip.entitlements;
+				INFOPLIST_FILE = TourMerchClip/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = net.insoc.tourmerch.Clip;
+				PRODUCT_NAME = TourMerchClip;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		88DD2074CC5F3F00BF4910A1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_EXISTENTIAL_ANY = YES;
+				SWIFT_UPCOMING_FEATURE_INTERNAL_IMPORTS_BY_DEFAULT = NO;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		BE4B9B8808474C988C5906E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TourMerch/Resources/TourMerch.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = TourMerch/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = net.insoc.tourmerch;
+				PRODUCT_NAME = TourMerch;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D6A9AA37555FDF11B0A92117 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TourMerchClip/Resources/TourMerchClip.entitlements;
+				INFOPLIST_FILE = TourMerchClip/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = net.insoc.tourmerch.Clip;
+				PRODUCT_NAME = TourMerchClip;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D8BBDDD51BFDA6A6943BD644 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_EXISTENTIAL_ANY = YES;
+				SWIFT_UPCOMING_FEATURE_INTERNAL_IMPORTS_BY_DEFAULT = NO;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		F32ED82BD7E1A107D4CA5C8C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TourMerch/Resources/TourMerch.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = TourMerch/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = net.insoc.tourmerch;
+				PRODUCT_NAME = TourMerch;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		09B9408F51D6954FB11697BB /* Build configuration list for PBXNativeTarget "TourMerchClip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				74543A509AC80FC679435147 /* Debug */,
+				D6A9AA37555FDF11B0A92117 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2410ACD523EA77499F040BFE /* Build configuration list for PBXNativeTarget "TourMerch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F32ED82BD7E1A107D4CA5C8C /* Debug */,
+				BE4B9B8808474C988C5906E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A37569EC4FF6963A4F8DFA83 /* Build configuration list for PBXProject "Clip-App-Blog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88DD2074CC5F3F00BF4910A1 /* Debug */,
+				D8BBDDD51BFDA6A6943BD644 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5434650CEDFF9F57C03554B4 /* Project object */;
+}
